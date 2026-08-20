@@ -3,12 +3,12 @@
 <html class="scroll-smooth" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>The Living Record: Digital Twin Roofs | RoofMetaverse</title>
+<title>Digital Twin Roofs - RoofMetaverse</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
         tailwind.config = {
@@ -17,237 +17,253 @@
                 extend: {
                     "colors": {
                         "on-error": "#ffffff",
-                        "surface-dim": "#E3D2BC", 
-                        "on-tertiary": "#ffffff",
-                        "surface-container-low": "#fff1e8",
-                        "on-tertiary-container": "#fff5e9",
-                        "surface-container-highest": "#f2dfd2",
-                        "on-secondary-fixed": "#341100",
-                        "background": "#F7F1E6", 
-                        "primary": "#A85D34", 
-                        "surface-container": "#feeadd",
-                        "on-surface": "#2A2018", 
-                        "on-primary": "#ffffff",
-                        "on-tertiary-fixed": "#261900",
-                        "on-primary-container": "#fff4f0",
-                        "secondary": "#7A4020", 
-                        "on-primary-fixed": "#341100",
-                        "on-tertiary-fixed-variant": "#5d4200",
-                        "on-primary-fixed-variant": "#74350e",
-                        "on-surface-variant": "#2A2018", 
-                        "on-secondary-container": "#793f1f",
-                        "primary-fixed-dim": "#ffb691",
+                        "primary-container": "#a85d34",
+                        "on-background": "#231a12",
+                        "inverse-on-surface": "#ffeee2",
                         "surface-container-high": "#f8e5d8",
-                        "tertiary-fixed": "#ffdea5",
-                        "on-error-container": "#93000a",
-                        "inverse-surface": "#1F1810", 
-                        "outline": "#8C6220", 
-                        "primary-fixed": "#ffdbcb",
-                        "tertiary-fixed-dim": "#D1A039", 
-                        "on-background": "#2A2018",
-                        "primary-container": "#A85D34",
-                        "outline-variant": "#d9c2b7",
-                        "surface-variant": "#E3D2BC", 
-                        "surface-tint": "#914b24",
-                        "tertiary-container": "#926a00",
-                        "on-secondary": "#ffffff",
-                        "secondary-fixed": "#ffdbcb",
-                        "secondary-container": "#ffae85",
-                        "surface": "#F7F1E6", 
-                        "on-secondary-fixed-variant": "#6f3718",
-                        "inverse-on-surface": "#F7F1E6",
+                        "surface-container": "#feeadd",
                         "error-container": "#ffdad6",
+                        "surface": "#fff8f5",
                         "inverse-primary": "#ffb691",
-                        "tertiary": "#3D6B5C", 
-                        "surface-bright": "#fff8f5",
-                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#ffb691",
+                        "on-primary-fixed": "#341100",
+                        "secondary-fixed": "#ffdbcb",
+                        "secondary": "#8c4e2d",
+                        "surface-tint": "#914b24",
+                        "on-secondary-fixed-variant": "#6f3718",
+                        "outline-variant": "#d9c2b7",
+                        "on-primary-fixed-variant": "#74350e",
+                        "inverse-surface": "#392e26",
                         "error": "#ba1a1a",
-                        "secondary-fixed-dim": "#ffb692"
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#fff8f5",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#54433c",
+                        "secondary-container": "#ffae85",
+                        "surface-bright": "#fff8f5",
+                        "tertiary": "#745300",
+                        "primary": "#8a451e",
+                        "on-secondary-fixed": "#341100",
+                        "tertiary-container": "#926a00",
+                        "outline": "#87736a",
+                        "on-tertiary-fixed-variant": "#5d4200",
+                        "on-surface": "#231a12",
+                        "on-secondary-container": "#793f1f",
+                        "on-tertiary-container": "#fff5e9",
+                        "surface-variant": "#f2dfd2",
+                        "secondary-fixed-dim": "#ffb692",
+                        "on-primary-container": "#fff4f0",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffdbcb",
+                        "surface-dim": "#e9d7ca",
+                        "surface-container-low": "#fff1e8",
+                        "tertiary-fixed": "#ffdea5",
+                        "on-tertiary-fixed": "#261900",
+                        "surface-container-highest": "#f2dfd2",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#f3be55"
                     },
                     "borderRadius": {
-                        "DEFAULT": "0.125rem",
-                        "lg": "0.25rem",
-                        "xl": "0.5rem",
-                        "full": "0.75rem"
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
                     },
                     "spacing": {
-                        "section-gap-desktop": "120px",
-                        "base": "8px",
-                        "section-gap-mobile": "64px",
-                        "grid-margin": "24px",
-                        "grid-gutter": "24px"
+                        "stack-sm": "8px",
+                        "unit": "4px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-lg": "48px",
+                        "stack-md": "24px",
+                        "margin-desktop": "64px"
                     },
                     "fontFamily": {
                         "headline-lg": ["Space Grotesk"],
                         "display-lg": ["Space Grotesk"],
+                        "body-lg": ["Work Sans"],
+                        "mono-technical": ["Space Grotesk"],
+                        "label-caps": ["Space Grotesk"],
                         "body-md": ["Work Sans"],
                         "headline-md": ["Space Grotesk"],
-                        "headline-sm": ["Space Grotesk"],
-                        "headline-lg-mobile": ["Space Grotesk"],
-                        "body-lg": ["Work Sans"],
-                        "label-caps": ["Work Sans"]
+                        "headline-lg-mobile": ["Space Grotesk"]
                     },
                     "fontSize": {
-                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "headline-lg": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
                         "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
-                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "500" }],
-                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
-                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
                         "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }]
+                        "mono-technical": ["14px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }]
                     }
                 }
             }
         }
     </script>
 <style>
-        body {
-            background-color: #F7F1E6;
-            color: #2A2018;
+        .blueprint-grid {
+            background-image: linear-gradient(rgba(168, 93, 52, 0.1) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(168, 93, 52, 0.1) 1px, transparent 1px);
+            background-size: 24px 24px;
         }
-        
-        .scan-line {
-            background-image: repeating-linear-gradient(to right, transparent, transparent 4px, #A85D34 4px, #A85D34 8px);
-            background-size: 8px 1px;
-            background-repeat: repeat-x;
-            height: 1px;
-            width: 100%;
+        .technical-dashed-border {
+            border: 1px dashed rgba(168, 93, 52, 0.5);
         }
-
-        .copper-dashed-border {
-            border: 1px dashed #A85D34;
+        .technical-solid-border {
+            border: 1px solid rgba(42, 32, 24, 0.15);
         }
-
-        .verdigris-glow {
-            box-shadow: 0 0 15px rgba(61, 107, 92, 0.4);
+        .accordion-content {
+            transition: max-height 0.3s ease-out, padding 0.3s ease;
+            max-height: 0;
+            overflow: hidden;
+        }
+        .accordion-active .accordion-content {
+            max-height: 500px; /* Arbitrary large value */
+        }
+        .accordion-icon {
+            transition: transform 0.3s ease;
+        }
+        .accordion-active .accordion-icon {
+            transform: rotate(180deg);
         }
     </style>
 </head>
-<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md bg-background text-on-background selection:bg-primary selection:text-on-primary">
-<!-- TopNavBar -->
-<header class="bg-surface-variant/90 backdrop-blur-md dark:bg-inverse-surface/90 fixed top-0 w-full z-50 h-16 border-b border-outline-variant/30 shadow-sm">
-<div class="flex justify-between items-center px-grid-margin max-w-7xl mx-auto h-full">
-<a class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2 hover:opacity-80 transition-all duration-300 active:scale-95 transition-transform" href="#">
-<span class="material-symbols-outlined" data-icon="architecture" data-weight="fill" style="font-variation-settings: 'FILL' 1;">architecture</span>
-                RoofMetaverse
-            </a>
-<nav class="hidden md:flex gap-8 items-center font-label-caps text-label-caps">
-<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors hover:opacity-80 transition-all duration-300" href="#">Drone &amp; 3D</a>
-<a class="text-primary dark:text-tertiary-fixed-dim border-b-2 border-primary dark:border-tertiary-fixed-dim pb-1 hover:opacity-80 transition-all duration-300" href="#">Digital Twins</a>
-<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors hover:opacity-80 transition-all duration-300" href="#">AR Visuals</a>
-<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors hover:opacity-80 transition-all duration-300" href="#">VR Training</a>
-<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors hover:opacity-80 transition-all duration-300" href="#">Blog</a>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation (Shared Component Integration) -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant/30 flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto flat no shadows">
+<div class="font-display text-headline-md text-inverse-surface">RoofMetaverse</div>
+<nav class="hidden md:flex gap-gutter items-center h-full">
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors hover:text-primary-container" href="#">Drone &amp; 3D Modeling</a>
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1 hover:text-primary-container" href="#">Digital Twin Roofs</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors hover:text-primary-container" href="#">AR Visualization</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors hover:text-primary-container" href="#">VR Training</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors hover:text-primary-container" href="#">Blog</a>
 </nav>
-<div class="hidden md:flex items-center gap-4">
-<span class="font-label-caps text-label-caps text-on-surface-variant font-medium flex items-center gap-1">
-<span class="material-symbols-outlined text-sm" data-icon="call">call</span>
-                     844-967-5247
-                </span>
-<a class="bg-primary hover:bg-secondary text-on-primary font-label-caps text-label-caps px-6 py-2.5 rounded hover:opacity-80 transition-all duration-300 active:scale-95 transition-transform" href="#">Get Matched</a>
+<div class="hidden md:flex items-center gap-stack-md">
+<span class="font-mono-technical text-mono-technical text-secondary">844-967-5247</span>
+<button class="bg-primary text-on-primary px-6 py-3 rounded font-headline-md text-body-md hover:bg-primary-container transition-colors shadow-sm">Get Matched</button>
 </div>
-<button class="md:hidden text-primary">
-<span class="material-symbols-outlined" data-icon="menu">menu</span>
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
 </button>
-</div>
 </header>
-<main class="flex-grow pt-16">
-<!-- 1. HERO -->
-<section class="relative min-h-[819px] flex items-center justify-center overflow-hidden bg-inverse-surface">
-<div class="absolute inset-0 bg-cover bg-center opacity-40 mix-blend-overlay" data-alt="A high-end, cinematic wide shot of an architect or contractor's hands holding a rugged tablet on a construction site or modern office. The tablet screen displays a glowing, wireframe 3D model of a complex residential roof structure overlaid on a drone photograph. The scene is lit with warm, dramatic lighting, emphasizing the technical precision and digital-to-physical connection. The overall color palette leans heavily into rich coppers, deep bronzes, and dark umbers, aligning with a premium, trade publication aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCtVJvmAv5ioVM_qdPKFcWnXfI5Q9elbayFK3TNbXXxHW1JBsk5vZaasrFCzF_p9xFyu3XA7OZm-nNtXyesRCiH2R504hD4Rr85e3q8Q0m0z-DnB4uIX-7MV7y8MQaBkzer9Ub5Im2CDt3YKdsr92EFXKGFQ727ifhbjDF4mbddMgwBSlaqBUjR_mWItCzJo5Wu2xtbxt4sUflPhLHNxvh2hBAmD49Imph2HlrMqwXqQaRKHnUPta1FVhR0KKJRfLtg-Wgrn2bVsVeH')"></div>
-<!-- Warm Overlay -->
-<div class="absolute inset-0 bg-secondary/60"></div>
-<div class="relative z-10 w-full max-w-7xl mx-auto px-grid-margin py-section-gap-mobile md:py-section-gap-desktop text-center">
-<div class="mb-8 font-label-caps text-label-caps text-inverse-on-surface/80 tracking-widest flex justify-center items-center gap-2">
-<a class="hover:text-primary transition-colors" href="#">Home</a>
-<span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
-<span class="text-tertiary-fixed-dim">Digital Twin Roofs</span>
+<main class="pt-20">
+<!-- 1. HERO SECTION -->
+<section class="relative w-full min-h-[819px] flex items-center bg-inverse-surface overflow-hidden">
+<div class="absolute inset-0 z-0" data-alt="A cinematic, high-quality photograph of a professional roofing contractor standing on a residential roof at golden hour. He is looking intently at an iPad or rugged tablet which displays a highly detailed, glowing 3D wireframe mesh (digital twin) overlaying the physical roof structure. The lighting is warm and dramatic, emphasizing the intersection of tough physical labor and cutting-edge architectural technology. Shot with a shallow depth of field, warm earth tones, hyper-realistic details." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDLxZCRI0I8d1gNWsm5Fwu8hN5S07bN4txuT6hqpc5iEZG4WLH_or_QNqBlj0041dkzt43z4bNeaSVLQvwnWXM5O-ogkSTC7PBnew-wHdlIZJLWSBJf4N86nYsL_RfiixzxJUKi_iz8Rxsa-abdvybigOYl30HlhpfqG4C8CivZabI_qv1U-eqLySul9Coo3v19jaY_oHl-sJj7i_tJ1plLm3yABv5IXC3qCPqpakvnRjP4pQUWEunraR6Ay0RMdGvyx3y41TO7ta19')">
+<div class="absolute inset-0 bg-[#392e26]/80 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface to-transparent"></div>
 </div>
-<h1 class="font-display-lg text-display-lg text-on-primary mb-6 max-w-4xl mx-auto leading-tight">
-                    The Living Record: <br/> <span class="text-tertiary-fixed-dim">Digital Twin Roofs</span>
-</h1>
-<p class="font-body-lg text-body-lg text-inverse-on-surface/90 max-w-2xl mx-auto">
-                    Beyond a simple 3D model, the digital twin is a permanent, precise data asset for the entire lifecycle of a property.
-                </p>
-<div class="mt-12 flex justify-center">
-<div class="scan-line w-64 opacity-60"></div>
+<div class="relative z-10 w-full max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop">
+<nav class="mb-stack-lg font-mono-technical text-mono-technical text-secondary-fixed opacity-80 flex items-center gap-2">
+<a class="hover:text-primary-fixed transition-colors" href="#">Home</a>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0;">chevron_right</span>
+<span class="text-primary-fixed font-bold">Digital Twin Roofs</span>
+</nav>
+<div class="max-w-3xl">
+<h1 class="font-display-lg text-display-lg text-inverse-on-surface mb-stack-md">What Is a Digital Twin of a Roof?</h1>
+<p class="font-body-lg text-body-lg text-surface-container-high mb-stack-lg border-l-2 border-primary pl-stack-md">
+                        Where physical reality meets persistent data. Discover how an updatable 3D model tied to precise physical measurements revolutionizes property management and contractor verification.
+                    </p>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-transparent"></div>
+</section>
+<!-- 2. INTRO SECTION -->
+<section class="py-24 bg-surface relative">
+<div class="absolute inset-0 blueprint-grid opacity-30 z-0"></div>
+<div class="relative z-10 w-full max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 md:col-start-3 technical-solid-border bg-surface-container-lowest p-margin-desktop relative">
+<div class="absolute top-0 left-0 w-16 h-[2px] bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-stack-md">Beyond the Static Scan</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-stack-md">
+<p>
+                                A simple drone scan captures a single moment in time. A <strong>Digital Twin</strong>, however, is a living, persistent 3D model intrinsically linked to real-world metadata.
+                            </p>
+<p>
+                                It serves as an evolving architectural record—allowing contractors, property owners, and insurance adjusters to track wear, record repairs, and simulate future environmental impacts over the entire lifespan of the structure.
+                            </p>
+</div>
+</div>
 </div>
 </div>
 </section>
-<!-- 2. WHAT IT IS -->
-<section class="bg-surface py-section-gap-mobile md:py-section-gap-desktop relative overflow-hidden">
-<div class="max-w-7xl mx-auto px-grid-margin grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-<div>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-6">Precision Built from Reality</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
-                        A digital twin is not a generic architectural template or an estimation sketch. It is a highly precise, continuously-referenceable 3D data model of a specific, existing roof structure.
-                    </p>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
-                        Constructed using high-resolution drone photogrammetry and LiDAR capture, this asset provides unparalleled accuracy, down to the millimeter. It serves as a single source of truth for contractors, owners, and insurers alike.
-                    </p>
-<div class="flex items-center gap-4 text-tertiary font-label-caps text-label-caps">
-<span class="material-symbols-outlined" data-icon="straighten">straighten</span>
-<span>Millimeter Accuracy</span>
-<span class="w-1 h-1 rounded-full bg-primary mx-2"></span>
-<span class="material-symbols-outlined" data-icon="360">360</span>
-<span>Fully Navigable</span>
+<!-- 3. WHAT MAKES IT A 'TWIN' -->
+<section class="py-24 bg-surface-variant relative">
+<div class="w-full max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Anatomy of a Twin</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-stack-sm max-w-2xl">The critical distinctions between a visual model and a true digital counterpart.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Card 1 -->
+<div class="technical-solid-border bg-surface-container-lowest p-8 hover:technical-dashed-border transition-all duration-300 group">
+<div class="w-12 h-12 bg-surface-variant rounded flex items-center justify-center mb-stack-md text-primary">
+<span class="material-symbols-outlined" data-icon="history" style="font-variation-settings: 'FILL' 0;">history</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Persistent Record</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Maintains a comprehensive, unalterable timeline of the roof's condition from installation through every inspection.
+                        </p>
+</div>
+<!-- Card 2 -->
+<div class="technical-solid-border bg-surface-container-lowest p-8 hover:technical-dashed-border transition-all duration-300 group relative overflow-hidden">
+<div class="absolute inset-0 blueprint-grid opacity-10 z-0"></div>
+<div class="relative z-10">
+<div class="w-12 h-12 bg-primary-container text-on-primary-container rounded flex items-center justify-center mb-stack-md">
+<span class="material-symbols-outlined" data-icon="update" style="font-variation-settings: 'FILL' 0;">update</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Dynamic Updates</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                Newly captured data from subsequent inspections or repairs seamlessly integrates, updating the core structural model.
+                            </p>
 </div>
 </div>
-<div class="relative group">
-<div class="absolute -inset-4 bg-surface-dim rounded-xl transform rotate-2 group-hover:rotate-1 transition-transform duration-500 border border-outline/20"></div>
-<img class="relative rounded shadow-lg object-cover w-full h-[400px] border border-outline/30 z-10" data-alt="A detailed, macro-style rendering of a digital twin roof model dissolving into a point-cloud LiDAR scan. The left half shows a photorealistic roof texture, while the right half reveals a complex network of copper and bronze glowing dots and lines forming the structure's geometry. Set against a clean, parchment-colored background, embodying a technical, editorial blueprint aesthetic with high-end corporate execution." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgIduA_J3Ss0aNFztWxSZ4jnZrw6q4VOdQ42cLQVZHQqaWspd8jRLI2-bPFY6wLKfoksWfhQLSrUqoV_AU1-przzYqRzsU60L69TLagKfqLI6FXDB_BR5ye5U_296BNurcXLBL9O1vhmcHhZgHJbFAz1OBL-aoxoMnxmHw7w58v8VsLwpLAnh1JcqKFf0lPFTk560R02ItibK7d7lPW1hXnHzJVosA9ZnIslt3JaT8sgV5QOAKGawIuyGUfzwO5wteNm1FUsgr5f4t"/>
-<!-- Decorative Annotations -->
-<div class="absolute top-8 -right-8 z-20 hidden md:block">
-<div class="flex items-center gap-2 text-primary font-label-caps text-label-caps bg-surface px-3 py-1 rounded shadow-sm border border-outline/20">
-<span class="w-2 h-2 rounded-full bg-tertiary"></span>
-                            Verified Capture
-                        </div>
+<!-- Card 3 -->
+<div class="technical-solid-border bg-surface-container-lowest p-8 hover:technical-dashed-border transition-all duration-300 group">
+<div class="w-12 h-12 bg-surface-variant rounded flex items-center justify-center mb-stack-md text-primary">
+<span class="material-symbols-outlined" data-icon="description" style="font-variation-settings: 'FILL' 0;">description</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Material &amp; Warranty Links</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Embedded technical metadata connects specific roof facets to manufacturer warranties and material batch numbers.
+                        </p>
+</div>
+<!-- Card 4 -->
+<div class="technical-solid-border bg-surface-container-lowest p-8 hover:technical-dashed-border transition-all duration-300 group">
+<div class="w-12 h-12 bg-surface-variant rounded flex items-center justify-center mb-stack-md text-primary">
+<span class="material-symbols-outlined" data-icon="handshake" style="font-variation-settings: 'FILL' 0;">handshake</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Lifetime Reference</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            A shared, objective source of truth accessible by the property owner, current contractor, and insurance providers.
+                        </p>
 </div>
 </div>
 </div>
 </section>
 </main>
-<!-- Footer -->
-<footer class="bg-inverse-surface dark:bg-surface-dim w-full py-section-gap-mobile md:py-section-gap-desktop border-t border-primary/20 no-underline transition-all duration-300 ease-in-out">
-<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter px-grid-margin max-w-7xl mx-auto">
-<div class="md:col-span-1">
-<a class="font-headline-md text-headline-md font-bold text-primary-fixed-dim dark:text-primary flex items-center gap-2 hover:translate-x-1 transition-transform duration-200" href="#">
-<span class="material-symbols-outlined" data-icon="architecture" data-weight="fill" style="font-variation-settings: 'FILL' 1;">architecture</span>
-                    RoofMetaverse
-                </a>
-<p class="mt-4 font-body-md text-body-md text-surface-variant dark:text-on-surface-variant">
-                    Bridging traditional craftsmanship with architectural technology.
-                </p>
-</div>
-<div class="md:col-span-2 grid grid-cols-2 gap-8">
-<div>
-<h3 class="font-headline-sm text-headline-sm text-on-primary-fixed-variant dark:text-on-surface mb-4">Technology</h3>
-<ul class="space-y-3 font-body-md text-body-md">
-<li><a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim hover:translate-x-1 transition-transform duration-200 block" href="#">Drone Tech</a></li>
-<li><a class="text-tertiary-fixed-dim font-bold hover:translate-x-1 transition-transform duration-200 block" href="#">Digital Twins</a></li>
-<li><a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim hover:translate-x-1 transition-transform duration-200 block" href="#">VR/AR</a></li>
-</ul>
-</div>
-<div>
-<h3 class="font-headline-sm text-headline-sm text-on-primary-fixed-variant dark:text-on-surface mb-4">Company</h3>
-<ul class="space-y-3 font-body-md text-body-md">
-<li><a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim hover:translate-x-1 transition-transform duration-200 block" href="#">Our Story</a></li>
-<li><a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim hover:translate-x-1 transition-transform duration-200 block" href="#">Careers</a></li>
-<li><a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim hover:translate-x-1 transition-transform duration-200 block" href="#">Press</a></li>
-</ul>
-</div>
-</div>
-<div class="md:col-span-1">
-<h3 class="font-headline-sm text-headline-sm text-on-primary-fixed-variant dark:text-on-surface mb-4">Legal</h3>
-<ul class="space-y-3 font-body-md text-body-md mb-8">
-<li><a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim hover:translate-x-1 transition-transform duration-200 block" href="#">Privacy</a></li>
-<li><a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim hover:translate-x-1 transition-transform duration-200 block" href="#">Terms</a></li>
-<li><a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim hover:translate-x-1 transition-transform duration-200 block" href="#">Compliance</a></li>
-</ul>
-<p class="font-label-caps text-label-caps text-surface-variant dark:text-on-surface-variant/60">
-                    © 2024 RoofMetaverse. Chandler, AZ. All rights reserved.
-                </p>
-</div>
-</div>
-</footer>
+<script>
+        // Simple accordion logic
+        document.querySelectorAll('.accordion-header').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.parentElement;
+                const isActive = item.classList.contains('accordion-active');
+                
+                // Close all
+                document.querySelectorAll('.accordion-active').forEach(activeItem => {
+                    activeItem.classList.remove('accordion-active');
+                });
+                
+                // Open clicked if it wasn't active
+                if (!isActive) {
+                    item.classList.add('accordion-active');
+                }
+            });
+        });
+    </script>
 </body></html>
