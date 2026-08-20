@@ -1,0 +1,66 @@
+ROOFMETAVERSE.COM — BUILD STATUS
+Built: 2026-08-20
+Operator: Contractors Choice Agency
+Worker: josh-desk-4@mesh (worker-c)
+
+ANGLE
+-----
+NOT a literal virtual-world/AR-VR-product/NFT site. "RoofMetaverse" is validated (via serper +
+DataForSEO — literal phrase has zero measurable search volume) and built as CCA's own coined
+umbrella term for 4 REAL, existing roofing technologies:
+  - Drone & 3D Roof Modeling (established, 1,300/mo search volume, high competition — EagleView/
+    Hover/DroneDeploy category)
+  - Digital Twin Roofs (emerging, 70/mo, low competition — most winnable keyword position)
+  - AR Damage Visualization (near-zero volume, deliberately framed as early-stage/honest)
+  - VR Contractor Training (30/mo, low competition, real precedent — Owens Corning/PIXO VR)
+Every technology page is explicit about maturity: "available today" vs. "still maturing" — no
+technology is oversold, no gimmick angle was forced onto the domain name.
+
+ROUTES: 12 top-level pages + 4 seeded blog posts = 16 pages, 20 generated static routes
+  (Home, Drone & 3D Roof Modeling, Digital Twin Roofs, AR Damage Visualization,
+   VR Contractor Training, Get Matched, About, Contact, Blog index + 4 posts, Privacy, Terms,
+   sitemap.xml, robots.txt, 404)
+
+HOMEPAGE: 9 sections (hero, honest definition band, 4-tech grid, why-it-matters-for-insurance,
+  real-vs-hype, how-matching-works, FAQ, final CTA, footer)
+
+IMAGES: 8 real AI-generated (Gemini) images, warm copper/bronze grading, zero neon-tech
+  clichés, 780KB total for all 8 (well under budget)
+
+STITCH COVERAGE: 3 real Stitch-generated screens (home, drone-and-3d-roof-modeling,
+  digital-twin-roofs) — verified via ls .stitch-pages/*.html and screenshot review. See
+  ai/research/stitch-design/README.md for full detail including a process note on a duplicate
+  generation pass (self-corrected, documented transparently, no impact on final quality).
+
+FORMS: quote (Get Matched) + contact, both Netlify-ready — honeypot, AEO traffic_source/
+  landing_url hidden fields, __forms.html decoy registered, netlify.toml direct-url webhooks.
+
+PALETTE: warm earth tones only — copper #A85D34 / bronze #7A4020 / amber #D1A039 /
+  verdigris #3D6B5C / blueprint-dark #1F1810 / parchment #F7F1E6. Zero purple/pink/blue/neon —
+  deliberately resisted the VR/tech-cliché temptation per house style. Verified via
+  pre-deploy-content-check.sh: "no banned hues found."
+  Deliberately DISTINCT from contractorconsumercritique.com's terracotta/sage/espresso system
+  (per the fleet's "unique design per site" rule) — copper/verdigris/blueprint-dark instead,
+  Space Grotesk + Work Sans instead of Fraunces + Inter.
+
+BUILD: pnpm run build GREEN. Static export (output:'export', publish=out), next pinned 15.3.9,
+  react/react-dom pinned 19.2.0, pnpm-lock.yaml only (no package-lock.json).
+
+PNPM-WORKSPACE.YAML SCAFFOLD BUG: checked per host's mid-build alert. This project's
+  pnpm-workspace.yaml was written correctly from the initial scaffold (packages: ["."], NOT
+  packages: []) and reconfirmed at final commit time. No fix needed — was never broken.
+
+GATE: bash pre-deploy-content-check.sh roofmetaverse.com <path> -> PASS (exit 0)
+
+QA: visual-checked via playwright-cli (desktop 1440px + mobile 390px), all 4 tech pages +
+  homepage spot-checked, scroll-reveal sections confirmed working, no console errors on a clean
+  server. See ai/QA.md for full detail, including a mid-build concurrent-process incident
+  (duplicate next build/dev processes racing on .next/, traced and resolved) that briefly
+  produced a false-alarm unstyled screenshot — re-verified clean afterward.
+
+CONTENT INTEGRITY: zero fabricated stats/testimonials/adoption numbers. Real, checkable claims
+  only (EagleView/Hover/DroneDeploy as an established category, Owens Corning/PIXO VR as a real
+  trade-press-covered training partnership). Placeholder sweep clean.
+
+NOT DONE (per instructions): no push to GitHub (MCERQUA/roofmetaverse.com), no Netlify deploy —
+  build + commit only, reporting to manager for host hand-off.
