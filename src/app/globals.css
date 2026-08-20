@@ -7,30 +7,40 @@
 
 @layer base {
 :root {
-  --background: 240 10% 4%;          /* #0a0a0f */
-  --foreground: 214 32% 91%;          /* #e2e8f0 */
+  /* RoofMetaverse — copper/bronze/amber/verdigris palette (light, corporate, unique) */
+  --background: 39 52% 94%;           /* #F7F1E6 parchment */
+  --foreground: 27 27% 13%;           /* #2A2018 walnut text */
 
-  --card: 222 47% 7%;                 /* #0d1117 */
-  --card-foreground: 214 32% 91%;     /* #e2e8f0 */
+  --card: 40 100% 99%;                /* #FFFDF9 */
+  --card-foreground: 27 27% 13%;      /* #2A2018 */
 
-  --primary: 217 91% 60%;             /* #3b82f6 — replace with brand */
+  --primary: 21 53% 43%;              /* #A85D34 copper */
+  --primary-dark: 21 58% 30%;         /* #7A4020 bronze */
   --primary-foreground: 0 0% 100%;    /* #ffffff */
 
-  --secondary: 215 20% 15%;           /* #1e293b */
-  --secondary-foreground: 214 32% 91%;
+  --secondary: 34 41% 81%;            /* #E3D2BC clay-taupe */
+  --secondary-foreground: 27 27% 13%;
 
-  --accent: 190 95% 39%;              /* #06b6d4 — replace with brand */
-  --accent-foreground: 0 0% 100%;
+  --accent: 41 62% 52%;               /* #D1A039 amber */
+  --accent-dark: 37 63% 34%;          /* #8C6220 umber */
+  --accent-foreground: 27 27% 13%;
 
-  --muted: 215 20% 15%;               /* #1e293b */
-  --muted-foreground: 215 16% 62%;    /* #94a3b8 */
+  --muted: 37 42% 88%;                /* #EDE3D3 stone */
+  --muted-foreground: 34 15% 42%;     /* #7C6E5C taupe */
 
-  --destructive: 0 84% 60%;           /* #ef4444 */
+  --destructive: 15 54% 40%;          /* #9C4A2E rust-warning (caveat icon, not UI error) */
   --destructive-foreground: 0 0% 100%;
 
-  --border: 215 20% 15%;              /* #1e293b */
-  --input: 215 20% 15%;
-  --ring: 217 91% 60%;                /* same as primary */
+  --verdigris: 160 27% 33%;           /* #3D6B5C copper-patina green — real-tech/verified accent */
+  --verdigris-foreground: 0 0% 100%;
+  --verdigris-dark: 161 28% 23%;      /* #2A4A40 */
+
+  --blueprint: 32 32% 9%;             /* #1F1810 dark contrast band */
+  --blueprint-foreground: 37 46% 89%; /* #F0E6D6 cream text on dark band */
+
+  --border: 36 40% 79%;               /* #DFCEB4 */
+  --input: 36 40% 79%;
+  --ring: 21 53% 43%;                 /* same as primary */
 
   --radius: 0.75rem;
 }
@@ -92,6 +102,28 @@ h1, h2, h3, h4, h5, h6 {
 }
 ::-webkit-scrollbar-thumb:hover {
   background: hsl(var(--muted-foreground));
+}
+
+/* ===== SECTION BAND TEXTURE (subtle blueprint scan-line wash on tinted bands) ===== */
+
+.band-texture {
+  position: relative;
+}
+.band-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.05;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    0deg,
+    hsl(var(--foreground)) 0px,
+    transparent 1px,
+    transparent 3px,
+    hsl(var(--foreground)) 4px,
+    transparent 6px,
+    transparent 18px
+  );
 }
 
 /* ===== TOUCH TARGETS (WCAG 2.5.5 / 2.5.8) ===== */
