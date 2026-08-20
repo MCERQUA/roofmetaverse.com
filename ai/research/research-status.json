@@ -1,0 +1,17 @@
+{
+  "project": "roofmetaverse.com",
+  "client": "josh",
+  "created": "2026-08-20",
+  "phases": {
+    "business-profile": { "status": "complete", "files": 1 },
+    "keyword-research": { "status": "complete", "files": 4 },
+    "competitor-analysis": { "status": "complete", "files": 6 },
+    "content-strategy": { "status": "complete", "files": 9 },
+    "topical-map": { "status": "complete", "files": 3 },
+    "local-seo": { "status": "not_applicable" },
+    "conversion-patterns": { "status": "complete", "files": 4 },
+    "design-plan": { "status": "complete", "files": 6 },
+    "content-writing": { "status": "not_started" }
+  },
+  "notes": "roof metaverse literal term confirmed near-zero search volume via both serper and DataForSEO. Real content angle validated: 4 genuine technology clusters (drone/3D modeling, digital twin, AR visualization, VR training). design-plan phase (ai/design/*.md + 3 Stitch screens) was completed out-of-scope by this research pass alongside the Phase 3 directive; parent should verify before build."
+}
