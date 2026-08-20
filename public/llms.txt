@@ -1,0 +1,20 @@
+# RoofMetaverse
+
+> A Contractors Choice Agency resource explaining the real technology reshaping roofing: drone & 3D roof modeling, digital twins, AR damage visualization, and VR contractor training. "RoofMetaverse" is our own coined umbrella term for this real technology convergence — NOT a literal virtual world, NOT NFTs or crypto. Every page is honest about what's available today versus what's still maturing.
+
+## Technology Guides
+- [Drone & 3D Roof Modeling](https://roofmetaverse.com/drone-and-3d-roof-modeling): How drones and photogrammetry turn a roof into a precise, measurable 3D model, and how accurate it really is.
+- [Digital Twin Roofs](https://roofmetaverse.com/digital-twin-roofs): What a digital twin actually is — a persistent, updatable 3D record tied to real measurements, not a one-time scan.
+- [AR Damage Visualization](https://roofmetaverse.com/ar-damage-visualization): How augmented reality is used to overlay damage assessments onto a physical roof — an honest look at an early-stage technology.
+- [VR Contractor Training](https://roofmetaverse.com/vr-contractor-training): How immersive VR training lets roofing crews practice technique and safety before working on a real roof.
+- [Get Matched](https://roofmetaverse.com/get-matched): Free, no-obligation matching with a licensed, insured roofing contractor from the Contractors Choice Agency network.
+
+## Blog
+- [How Accurate Are Drone Roof Measurements, Really?](https://roofmetaverse.com/blog/how-accurate-are-drone-roof-measurements)
+- [Digital Twin vs. Traditional Roof Inspection: What's the Difference?](https://roofmetaverse.com/blog/digital-twin-vs-traditional-roof-inspection)
+- [Why VR Training Is Changing How Roofers Learn the Trade](https://roofmetaverse.com/blog/vr-training-changing-how-roofers-learn)
+- [AR Damage Visualization: How Adjusters and Contractors Will Use It](https://roofmetaverse.com/blog/ar-damage-visualization-insurance-claims)
+
+## About
+- [About](https://roofmetaverse.com/about): Why Contractors Choice Agency built this resource, and why the name is a coined term, not a product.
+- [Contact](https://roofmetaverse.com/contact): Phone 844-967-5247, email josh@contractorschoiceagency.com, HQ Chandler, AZ.
